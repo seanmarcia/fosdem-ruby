@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ruby Devroom//FOSDEM 2027//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:20270130-ruby-devroom@seanmarcia.github.io
+DTSTAMP:20261214T150000Z
+DTSTART:20270130T093000Z
+DTEND:20270130T133000Z
+SUMMARY:Ruby Devroom at FOSDEM 2027
+LOCATION:AY2.112\, Building A\, ULB Solbosch\, Brussels\, Belgium
+DESCRIPTION:Kickoff at 10:30 CET. Eight Ruby talks and a wrap-up at
+  14:20.\nSchedule: https://seanmarcia.github.io/fosdem-ruby/
+ \nCampus map: https://nav.fosdem.org/l/ay2112/
+URL:https://seanmarcia.github.io/fosdem-ruby/
+END:VEVENT
+END:VCALENDAR

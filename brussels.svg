@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 600" fill="#fcf7eb" stroke="#191815" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="5" height="5" patternTransform="rotate(30)">
+      <circle cx="2" cy="2" r="1" stroke="none" fill="#191815"/>
+    </pattern>
+    <pattern id="shade" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(32)">
+      <path d="M0 0V4" stroke-width="2.8"/>
+    </pattern>
+    <g id="ball">
+      <circle r="24" stroke-width="2.8"/>
+      <path d="M-23-4Q-3-2 17-17A24 24 0 0 1-23-4" stroke="none" fill="url(#dots)"/>
+      <path d="M-24 1Q-4 11 23-6C27 15 11 25-4 23Q-21 20-24 1" stroke="none" fill="url(#shade)"/>
+      <path d="M-22 3Q2 12 23-5M-12-8Q-8-15 1-16" fill="none"/>
+      <path d="M-16 12Q0 19 19 6Q3 24-16 12" fill="#191815" stroke="none"/>
+      <path d="M-6 9Q0 11 5 8" fill="none" stroke="#fcf7eb" stroke-width="3"/>
+    </g>
+    <path id="star" d="M0-23Q3-3 17 0 3 2 0 23-2 3-17 0-3-3 0-23Z" fill="#191815"/>
+    <g id="window">
+      <path d="M0 17V0h9v17zm-1 2h11"/>
+      <path d="M2 2v13m1-8h5M5 1v14" stroke-width="1.65"/>
+    </g>
+    <g id="floor">
+      <use xlink:href="#window"/>
+      <use xlink:href="#window" x="16"/>
+      <use xlink:href="#window" x="32"/>
+      <path d="M-6 23h53"/>
+    </g>
+    <g id="house">
+      <path d="M-27 0v-110h5v-10h6v-9h8v-10h16v10h8v9h6v10h5V0Z"/>
+      <path d="M-27-109h54m-54 4h54m-45-15h36m-30-9h24m-20-10H8m-8 0v-8"/>
+      <circle cy="-148" r="2" fill="#191815"/>
+      <circle cy="-115" r="3" fill="#191815"/>
+      <use xlink:href="#floor" x="-20" y="-99"/>
+      <use xlink:href="#floor" x="-20" y="-70"/>
+      <use xlink:href="#floor" x="-20" y="-41"/>
+      <path d="M-25-14h50M-20 0v-10h8V0m8 0v-10h8V0m8 0v-10h8V0" fill="#191815"/>
+    </g>
+    <g id="guildhall">
+      <path d="M-35 0v-120q18-1 19-23a16 16 0 0 1 32 0q1 22 19 23V0Z"/>
+      <path d="M-35-120h70m-70 5h70m-70 31h70m-70 32h70m-60-60v90m10 0v-90m30 0v90m10 0v-90M0-160v-8"/>
+      <circle cy="-143" r="8"/>
+      <circle cy="-143" r="4" fill="#191815"/>
+      <use xlink:href="#window" x="-4" y="-108"/>
+      <use xlink:href="#window" x="-4" y="-77"/>
+      <use xlink:href="#window" x="-4" y="-46"/>
+      <path d="M-36-20h72m-65 20v-7a7 7 0 0 1 14 0v7m8 0v-7a7 7 0 0 1 14 0v7m8 0v-7a7 7 0 0 1 14 0v7" fill="#191815"/>
+    </g>
+    <path id="bird" d="M0 1Q12-1 16 8 22-4 34-4" stroke-width="3" fill="none"/>
+  </defs>
+
+  <!-- The Atomium -->
+  <g transform="translate(85 3) scale(.89) rotate(5 622 213)">
+    <path d="m620 60-105 81 42 129 67 78 104-79-44-131Zm5 8 53 73 41 125-95 73-61-73-40-122Z" fill-rule="evenodd"/>
+    <path d="m515 138 212 126-3 7-213-126zm42 126 125-128 5 5-124 129zm59-201h10l3 282h-10z"/>
+    <path d="m557 268 126-130m-162 5 203 126M619 79l3 260" fill="none" stroke-width="1.5"/>
+    <use xlink:href="#ball" transform="translate(520 145) scale(.83)"/>
+    <use xlink:href="#ball" transform="translate(685 138) scale(.88)"/>
+    <use xlink:href="#ball" transform="translate(560 267) scale(.83)"/>
+    <use xlink:href="#ball" transform="translate(626 345)"/>
+    <use xlink:href="#ball" transform="translate(622 201)"/>
+    <path d="M616 66 559 166l10 8 53-104 102 97 6-5-107-102Zm-49 103 157-10 1 9-158 10z"/>
+    <path d="m562 168 59 31 103-40 4 9-107 41-64-31Zm60 35 50 71-8 5-48-72Z"/>
+    <path d="m567 172 98 111-37 64-6-4 32-63-94-102Zm93 106 61-117 8 4-60 118Z"/>
+    <path d="m658 280 7 117h13l-9-117Zm64-115 11 260h8l-12-260Z" fill="url(#shade)"/>
+    <use xlink:href="#ball" transform="translate(725 268) scale(.8)"/>
+    <use xlink:href="#ball" transform="translate(622 62) scale(1.1)"/>
+    <use xlink:href="#ball" transform="translate(566 169) scale(1.24)"/>
+    <use xlink:href="#ball" transform="translate(723 165) scale(1.08)"/>
+    <use xlink:href="#ball" transform="translate(664 278) scale(1.16)"/>
+  </g>
+  <g fill="none">
+    <path d="M454 72h115m-122-8h-27c5-10 14-12 24-10 3-17 25-18 32-9 7-28 56-29 60 9q13-5 22 10h-87m-64 0h-7"/>
+    <path transform="translate(-14 -35)" d="M94 116h122m-96-8h-7c1-5 6-9 13-9 0-12 12-19 23-14 12-27 50-18 49 8q15-4 23 15h17m-137 0H77m64 0h24"/>
+    <path d="M17 322h75m-67-8q7-13 20-10c4-20 28-23 36-9 14-4 23 6 23 18h28m-85 1h30M590 316h56m-20-7q-6-8-16-7-8-23-28-14m126-26h46m-31-8h15"/>
+  </g>
+  <use xlink:href="#bird" transform="translate(313 53) rotate(-7)"/>
+  <use xlink:href="#bird" transform="translate(349 76) scale(.68)"/>
+  <use xlink:href="#bird" transform="translate(273 73) scale(.54)"/>
+  <use xlink:href="#bird" transform="translate(695 53) scale(.7)"/>
+  <use xlink:href="#star" transform="translate(234 118) scale(.83)"/>
+  <use xlink:href="#star" transform="translate(48 188) scale(.52)"/>
+  <use xlink:href="#star" transform="translate(526 96) scale(.47)"/>
+  <use xlink:href="#star" transform="translate(41 272) scale(.93)"/>
+  <use xlink:href="#star" transform="translate(385 23) scale(.45)"/>
+
+  <!-- Gables, shop fronts and the town hall -->
+  <g transform="translate(0 452)">
+    <path d="M39 0v-53h14v-37h13v-16h19v-18h23v31h11v-9h29v-38h18v-12h13v-5h18v45h34v-20h19v-8h24v-24h42v64h19v-8h21v-7h48v42h18v-14h31v-57h17v-10h24v39h23v-6h28v-17h24v22h80v-23h31v49h37v49h19V0Z" fill="url(#dots)" stroke-width="1.5"/>
+    <g transform="translate(100) scale(1 .8)">
+      <path d="M-18 0v-109h4v-31h3v-30l6-17 5-56 5 56 6 17v30h3v31h4V0Z"/>
+      <path d="M-5-187 0-239l5 52ZM-10-169l10-21 10 21ZM-10-140l10-24 10 24ZM-16-109l16-26 16 26Z" fill="url(#shade)"/>
+      <path d="M0-243v-9l3 4 4-2m-17 64v18m20-20v20m-24 13v19m28-18v18m-32 7v21m36-21v21m-38 3h40m-35-30h30m-27-30h24M0-165v23m-8-20v18m16-18v18M0-133v24m-10-22v20m20-20v20" fill="none"/>
+      <path d="m-3-80 3-17 3 17v18h-6Zm-10 0 3-11 2 11v18h-5Zm21 0 2-11 3 11v18H8Z" fill="#191815"/>
+    </g>
+    <use xlink:href="#house" transform="translate(56) scale(.78 .72)"/>
+    <use xlink:href="#guildhall" transform="translate(109) scale(1 .49)"/>
+    <use xlink:href="#guildhall" transform="translate(171) scale(.78 .77)"/>
+    <use xlink:href="#house" transform="translate(222) scale(.9 1.02)"/>
+    <use xlink:href="#house" transform="translate(266) scale(.74 .75)"/>
+    <use xlink:href="#house" transform="translate(335) scale(.84 .58)"/>
+    <use xlink:href="#guildhall" transform="translate(386) scale(.8 .62)"/>
+    <use xlink:href="#house" transform="translate(515) scale(.86 .96)"/>
+    <use xlink:href="#house" transform="translate(567) scale(1 .81)"/>
+    <use xlink:href="#guildhall" transform="translate(622) scale(.8 .7)"/>
+    <use xlink:href="#house" transform="translate(674) scale(.91 .95)"/>
+    <use xlink:href="#house" transform="translate(715) scale(.65 .73)"/>
+    <path d="M9 0h742M64 5h139m313 0h148m12 0h15m-235 6h99M51 9h-8"/>
+  </g>
+  <g fill="none">
+    <path d="M42 478h28l8-7h33m-50 20h34m-48 13h14m-32-34h5m172 8h29m-7 8h19m120-19h40m-55 6h29m224 3h35l-4-5h44m-1 10h24m-17 14h-21l-6-7h-23m58 21h-34m45-11h12M19 526h25m396-43h24m-167 15h35m12 10h37l6-6h12m215 47h63m-518 35h32m37-15h30m286 9h41m-271 7h-34m-201-47H71m-12 0h-8m424 40h11"/>
+    <path d="m88 512-17 6h52m467 10h63l-10-6h-25m-338-41h24l5-4h22m-25 107h85m-233-39h-47m-7 8H93m582-20h19m-48 27h-29"/>
+  </g>
+  <ellipse cx="375" cy="549" rx="232" ry="16" stroke="none" fill="#191815"/>
+  <path d="M240 562q110 24 311-1m-386-19h-31m430 11h63" stroke-width="3"/>
+</svg>
